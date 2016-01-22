@@ -1,4 +1,7 @@
 #### Everyone in the organization can access the organization's client show and index page
+Login as: account2@account.com
+password: ask Ryan for one
+
 1. Role checking:
   1. Attempt to edit or create a client
     1. If cannot manage client:
@@ -29,3 +32,4 @@
   2. Select a group
   3. Click add Selected client to groups
   4. The clients should appear in the group page
+
