@@ -1,9 +1,10 @@
-## There are 4 items that each role have:
+## There each role can have none or one or more of these privileges:
   1. Can they manage clients
   2. Can they manage staffs
   3. Can they manage roles
   4. Can they manage groups
-  5. Are they organization admins (if this option is check, they can everything)
+  5. Can they sent messages
+  6. Are they organization admins (if this option is check, they can do everything)
 <p> A role can be created without any of the option checked, but not recommended </p>
 
 
