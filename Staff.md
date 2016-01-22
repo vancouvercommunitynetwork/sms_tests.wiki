@@ -4,7 +4,7 @@ Goto: http://vcn-sms-new.herokuapp.com/
 
 Login as: account3@account.com
 
-password: ask Ryan for one
+password: ask for one
 
 1. Attempt to edit (unless yours) or create a Staff
   1. If cannot manage staff:
