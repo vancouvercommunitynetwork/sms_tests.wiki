@@ -1,4 +1,12 @@
 All should able to access the messages index and show page
+
+Goto: http://vcn-sms-new.herokuapp.com/
+
+Login as: account8@account.com
+
+password: ask Ryan for one
+
+
 1. Users' role doesn't allow them to send messages:
   1. redirect them to root_page with unauthorized message
 1. Users' role that allow them to send messages:
