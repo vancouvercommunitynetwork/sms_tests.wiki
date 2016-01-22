@@ -3,6 +3,8 @@
   2. Can they manage staffs
   3. Can they manage roles
   4. Can they manage groups
+  5. Are they organization admins (if this option is check, they can everything)
+<p> A role can be created without any of the option checked, but not recommended </p>
 
 
 1. Checking user's prilvige:
