@@ -3,7 +3,7 @@ Goto: http://vcn-sms-new.herokuapp.com/
 
 Login as: account4@account.com
 
-password: ask Ryan for one
+password: ask for one
 
 1. Attempt to edit or create a group
   1. If cannot manage group:
