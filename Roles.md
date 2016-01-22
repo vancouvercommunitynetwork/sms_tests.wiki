@@ -1,4 +1,13 @@
 ## There each role can have none or one or more of these privileges:
+Goto: http://vcn-sms-new.herokuapp.com/
+
+Login as: account5@account.com
+
+password: ask for one
+
+
+
+
   1. Can they manage clients
   2. Can they manage staffs
   3. Can they manage roles
