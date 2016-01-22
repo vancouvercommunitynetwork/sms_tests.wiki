@@ -1,12 +1,11 @@
 1. Non approved/suspend:
- 2. Attempted to login
-  3.  redirect to another page saying organization not approved yet.
+  * Attempted to login
+    1. redirect to another page saying organization not approved yet.
 
-1. Approved:
- 2. Unapproved/suspended user:
- *  Goto Login page and enter your info (assuming right password and email)
- *  Redirect to another page saying he/she not approved by the organization yet
-
- 2. Approved users:
- *  Goto Login page and enter your info (assuming right password and email)
- *  Redirects to messages page
+2. Approved:
+  * Unapproved/suspended user:
+    1. Goto Login page and enter your info (assuming right password and email)
+    2. Redirect to another page saying he/she not approved by the organization yet
+  * Approved users:
+    1. Goto Login page and enter your info (assuming right password and email)
+    2. Redirects to messages page
