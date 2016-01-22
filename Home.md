@@ -12,3 +12,5 @@ This is the wiki for the Sms. We will update this wiki from time to time. Please
 2. [Roles](https://github.com/vancouvercommunitynetwork/sms_tests/wiki/Roles)
 
 ## These sessions assuming you login as SMS admin:
+1. [Providers](https://github.com/vancouvercommunitynetwork/sms_tests/wiki/Providers)
+[Neighbourhood](https://github.com/vancouvercommunitynetwork/sms_tests/wiki/Neighbourhood)
