@@ -9,5 +9,6 @@ This is the wiki for the Sms. We will update this wiki from time to time. Please
 2. [Staff](https://github.com/vancouvercommunitynetwork/sms_tests/wiki/Staff)
 2. [Clients](https://github.com/vancouvercommunitynetwork/sms_tests/wiki/Clients)
 2. [Groups](https://github.com/vancouvercommunitynetwork/sms_tests/wiki/Groups)
+2. [Roles](https://github.com/vancouvercommunitynetwork/sms_tests/wiki/Roles)
 
 ## These sessions assuming you login as SMS admin:
