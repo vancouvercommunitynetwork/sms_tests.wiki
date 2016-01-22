@@ -1,6 +1,8 @@
 #### Everyone in the organization can access the organization's client show and index page
 Goto: http://vcn-sms-new.herokuapp.com/
+
 Login as: account2@account.com
+
 password: ask Ryan for one
 
 1. Client checking:
