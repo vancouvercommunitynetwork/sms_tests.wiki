@@ -1,4 +1,4 @@
-1. Checking roles:
+1. Checking user's prilvige:
   1. If cannot manage roles:
     * Kick to root page
   1. Else:
