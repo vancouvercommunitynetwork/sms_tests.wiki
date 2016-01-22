@@ -21,7 +21,7 @@
   3. Edit details
   4. Click save
 
-* Adding messaging credits for certain provider
+* Adding messaging credits for certain provider (temporary disabled) 
   1. Click on a provider
   2. Click on Add sms credits manually.
   3. Enter amount click add (shouldn't work if 0 and below was entered)
