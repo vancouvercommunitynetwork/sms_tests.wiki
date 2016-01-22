@@ -7,6 +7,6 @@
  3. Goto Login page and enter your info (assuming right password and email)
  4. Redirect to another page saying he/she not approved by the organization yet
 
-2. Approved users:
-3.    Goto Login page and enter your info (assuming right password and email)
-4.    Redirects to messages page
+ 2. Approved users:
+ 3. Goto Login page and enter your info (assuming right password and email)
+ 4. Redirects to messages page
