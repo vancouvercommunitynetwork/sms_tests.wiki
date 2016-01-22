@@ -1,5 +1,5 @@
-** Goto sign up page
-*** Sign up:
+## Goto sign up page
+### Sign up:
 - 1.1 Enter info (none of them existed)
   --  Should get an email saying it's registered
 - 1.2 Enter info (use one or more of these existing parameters: email, organization or phone)
