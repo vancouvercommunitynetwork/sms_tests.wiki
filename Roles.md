@@ -1,7 +1,8 @@
-1. If cannot manage roles:
-  * Kick to root page
-1. Else:
-  * Able to access roles' new,show,edit and index page
+1. Checking roles:
+  1. If cannot manage roles:
+    * Kick to root page
+  1. Else:
+    * Able to access roles' new,show,edit and index page
 1. New Role Creation:
   1. Name not enter in or already existed.
     * Return to new form page with errors
