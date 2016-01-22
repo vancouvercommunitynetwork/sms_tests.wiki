@@ -1,3 +1,11 @@
+Goto: http://vcn-sms-new.herokuapp.com/
+
+Login as: ask Ryan
+
+password: ask Ryan for one
+
+
+
 * Adding a new neighbourhood
   1. Click on Neighbourhood tab
   2. Click on "New Neighbourhood"
