@@ -1,3 +1,10 @@
+## There are 4 items that each role have:
+  1. Can they manage clients
+  2. Can they manage staffs
+  3. Can they manage roles
+  4. Can they manage groups
+
+
 1. Checking user's prilvige:
   1. If cannot manage roles:
     * Kick to root page
