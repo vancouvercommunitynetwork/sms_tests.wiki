@@ -4,7 +4,7 @@ Goto: http://vcn-sms-new.herokuapp.com/
 
 Login as: account8@account.com
 
-password: ask Ryan for one
+password: ask for one
 
 
 1. Users' role doesn't allow them to send messages:
