@@ -2,7 +2,7 @@
 
 Goto: http://vcn-sms-new.herokuapp.com/
 
-Login as: account3@account.com
+Login as: account3@example.com
 
 password: ask for one
 
