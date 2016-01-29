@@ -1,7 +1,7 @@
 ## There each role can have none or one or more of these privileges:
 Goto: http://vcn-sms-new.herokuapp.com/
 
-Login as: account5@account.com
+Login as: account5@example.com
 
 password: ask for one
 
