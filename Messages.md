@@ -2,7 +2,7 @@ All should able to access the messages index and show page
 
 Goto: http://vcn-sms-new.herokuapp.com/
 
-Login as: account8@account.com
+Login as: account8@example.com
 
 password: ask for one
 
