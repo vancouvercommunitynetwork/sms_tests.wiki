@@ -1,7 +1,7 @@
 ### Everyone can access group's show and index page
 Goto: http://vcn-sms-new.herokuapp.com/
 
-Login as: account4@account.com
+Login as: account4@example.com
 
 password: ask for one
 
