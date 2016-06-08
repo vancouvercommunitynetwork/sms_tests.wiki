@@ -9,7 +9,7 @@ This is the wiki for the Sms. We will update this wiki from time to time. Please
 2. [Staff](https://github.com/vancouvercommunitynetwork/sms_tests/wiki/Staff) - feature disabled do not test
 2. [Clients](https://github.com/vancouvercommunitynetwork/sms_tests/wiki/Clients)
 2. [Groups](https://github.com/vancouvercommunitynetwork/sms_tests/wiki/Groups)
-2. [Roles](https://github.com/vancouvercommunitynetwork/sms_tests/wiki/Roles)
+2. [Roles](https://github.com/vancouvercommunitynetwork/sms_tests/wiki/Roles) - feature disabled do not test
 
 ## These sessions assuming you login as SMS admin:
 1. [Providers](https://github.com/vancouvercommunitynetwork/sms_tests/wiki/Providers)
