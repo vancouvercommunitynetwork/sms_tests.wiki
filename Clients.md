@@ -5,7 +5,7 @@ Login as: account2@example.com
 
 password: ask for one
 
-1. Client checking:
+1. User checking:
   1. Attempt to edit or create a client
     1. If cannot manage client:
       * Kick to root page
