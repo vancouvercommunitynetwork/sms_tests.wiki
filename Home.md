@@ -14,3 +14,4 @@ This is the wiki for the Sms. We will update this wiki from time to time. Please
 ## These sessions assuming you login as SMS admin:
 1. [Providers](https://github.com/vancouvercommunitynetwork/sms_tests/wiki/Providers)
 2. [Neighbourhoods](https://github.com/vancouvercommunitynetwork/sms_tests/wiki/Neighbourhoods)
+3. [Prices](https://github.com/vancouvercommunitynetwork/sms_tests/wiki/Prices)
