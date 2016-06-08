@@ -1,9 +1,5 @@
 ### Everyone can access group's show and index page
-Goto: http://vcn-sms-new.herokuapp.com/
-
-Login as: account4@example.com
-
-password: ask for one
+Goto: http://vcn-sms-staging.herokuapp.com/
 
 1. Attempt to edit or create a group
   1. If cannot manage group:
