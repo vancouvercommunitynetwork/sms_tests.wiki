@@ -11,6 +11,7 @@ Goto: http://vcn-sms-staging.herokuapp.com/
     * Return to new form page with errors
   2. Else:
     * Able to submit and create a new group
+  3. After submit it will ask if you want to add client to the group, press skip if none
 3. group's editing
   1. change name to the one already existed within the provider
     - Error occur
@@ -32,9 +33,3 @@ Goto: http://vcn-sms-staging.herokuapp.com/
     3. Select Client in the second select bar
     4. Click add
     5. The client should appear in the group page
-6. Adding staff to group
-    1. type in the staff's email,name or phone number.
-    2. Select search type (either phone,email or name)
-    3. Select staff in the second select bar
-    4. Click add
-    5. The staff should appear in the group page
